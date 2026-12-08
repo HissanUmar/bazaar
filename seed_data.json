@@ -1,0 +1,1949 @@
+{
+ "market": {
+  "id": "gali-grid",
+  "name": "Gali Grid Bazaar",
+  "city": "Lahore",
+  "layout": {
+   "type": "grid",
+   "lanes_z": [
+    -18,
+    0,
+    18
+   ],
+   "galis_x": [
+    -24,
+    0,
+    24
+   ],
+   "shop_x": [
+    -16,
+    -8,
+    8,
+    16
+   ]
+  }
+ },
+ "shops": [
+  {
+   "id": "tech-mobile-zone",
+   "archetype": "mobile",
+   "position": 0,
+   "brand": {
+    "name": "Tech Mobile Zone",
+    "ur": "ٹیک موبائل زون",
+    "color": "#0f4c81",
+    "trim": "#7dd3fc"
+   },
+   "kind": "Mobile & accessories",
+   "tagline": "Easyload available — all networks",
+   "light": {
+    "glow": "#16283a",
+    "k": 0.42,
+    "bulb": "#e6f2ff",
+    "point": "#cfe8ff",
+    "pool": "#4a7fb5"
+   },
+   "look": {
+    "front": "glass",
+    "display": "cabinet",
+    "hero": "phone",
+    "extra": "stand",
+    "fixture": "tubes",
+    "demo": "table"
+   },
+   "menu": [
+    {
+     "section": "Menu",
+     "items": [
+      {
+       "name": "Phone cover",
+       "price": 350
+      },
+      {
+       "name": "Tempered glass",
+       "price": 250
+      },
+      {
+       "name": "Charger 25W",
+       "price": 850
+      },
+      {
+       "name": "Handsfree",
+       "price": 550
+      },
+      {
+       "name": "Easyload Rs 100",
+       "price": 100
+      },
+      {
+       "name": "Data cable",
+       "price": 300
+      }
+     ]
+    }
+   ],
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": "shifa-medical-store",
+   "archetype": "pharmacy",
+   "position": 1,
+   "brand": {
+    "name": "Shifa Medical Store",
+    "ur": "شفا میڈیکل سٹور",
+    "color": "#0e7490",
+    "trim": "#bfe9f2"
+   },
+   "kind": "Pharmacy",
+   "tagline": "Open 24 hours",
+   "light": {
+    "glow": "#173324",
+    "k": 0.42,
+    "bulb": "#e8fff0",
+    "point": "#e8fff0",
+    "pool": "#6fa88a"
+   },
+   "look": {
+    "front": "glass",
+    "display": "shelves",
+    "hero": "cross",
+    "extra": "scale",
+    "fixture": "tubes",
+    "layout": "flat"
+   },
+   "menu": [
+    {
+     "section": "Menu",
+     "items": [
+      {
+       "name": "Panadol (strip)",
+       "price": 45
+      },
+      {
+       "name": "ORS sachet",
+       "price": 30
+      },
+      {
+       "name": "BP check",
+       "price": 100
+      },
+      {
+       "name": "Vitamin C",
+       "price": 420
+      },
+      {
+       "name": "Bandage roll",
+       "price": 90
+      },
+      {
+       "name": "Thermometer",
+       "price": 650
+      }
+     ]
+    }
+   ],
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": "anwar-mithai-house",
+   "archetype": "mithai",
+   "position": 2,
+   "brand": {
+    "name": "Anwar Mithai House",
+    "ur": "انور مٹھائی ہاؤس",
+    "color": "#9d2449",
+    "trim": "#f6c453"
+   },
+   "kind": "Mithai & sweets",
+   "tagline": "Taza mithai, roz banti hai",
+   "light": {
+    "glow": "#5a2c14",
+    "k": 0.5,
+    "bulb": "#ffe9c4",
+    "point": "#ffe9c4",
+    "pool": "#d9a441"
+   },
+   "look": {
+    "front": "glass",
+    "hero": "tower",
+    "display": "shelves",
+    "extra": "scale",
+    "fixture": "tubes"
+   },
+   "menu": [
+    {
+     "section": "Menu",
+     "items": [
+      {
+       "name": "Gulab jamun",
+       "price": 640,
+       "unit": "kg"
+      },
+      {
+       "name": "Barfi",
+       "price": 780,
+       "unit": "kg"
+      },
+      {
+       "name": "Jalebi",
+       "price": 480,
+       "unit": "kg"
+      },
+      {
+       "name": "Motay ladoo",
+       "price": 560,
+       "unit": "kg"
+      },
+      {
+       "name": "Cham cham",
+       "price": 720,
+       "unit": "kg"
+      },
+      {
+       "name": "Mix mithai",
+       "price": 800,
+       "unit": "kg"
+      }
+     ]
+    }
+   ],
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": "al-noor-cloth-house",
+   "archetype": "cloth",
+   "position": 3,
+   "brand": {
+    "name": "Al-Noor Cloth House",
+    "ur": "النور کپڑا ہاؤس",
+    "color": "#7f1d3a",
+    "trim": "#fbbf24"
+   },
+   "kind": "Cloth & fabrics",
+   "tagline": "Silai ka intezam bhi hai",
+   "light": {
+    "glow": "#3f2d20",
+    "k": 0.45,
+    "bulb": "#f7ead2",
+    "point": "#f7ead2",
+    "pool": "#9a7b52"
+   },
+   "look": {
+    "front": "glass",
+    "hero": "suit",
+    "display": "bolts",
+    "extra": "rolls",
+    "fixture": "tubes"
+   },
+   "menu": [
+    {
+     "section": "Menu",
+     "items": [
+      {
+       "name": "Lawn 2-piece",
+       "price": 2450
+      },
+      {
+       "name": "Cotton suit",
+       "price": 1850
+      },
+      {
+       "name": "Shalwar kameez (unstitch)",
+       "price": 2200
+      },
+      {
+       "name": "Dupatta",
+       "price": 650
+      },
+      {
+       "name": "Chiffon suit",
+       "price": 3400
+      },
+      {
+       "name": "Boski",
+       "price": 1900,
+       "unit": "m"
+      }
+     ]
+    }
+   ],
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": "new-oven-bakery",
+   "archetype": "bakery",
+   "position": 4,
+   "brand": {
+    "name": "New Oven Bakery",
+    "ur": "نیو اوون بیکری",
+    "color": "#b45309",
+    "trim": "#fcd34d"
+   },
+   "kind": "Bakery",
+   "tagline": "Cake order ek din pehle",
+   "light": {
+    "glow": "#4a2410",
+    "k": 0.5,
+    "bulb": "#ffdfae",
+    "point": "#ffdfae",
+    "pool": "#c47b33"
+   },
+   "look": {
+    "front": "glass",
+    "hero": "cake",
+    "display": "shelves",
+    "extra": "tins",
+    "fixture": "tubes"
+   },
+   "menu": [
+    {
+     "section": "Cakes",
+     "items": [
+      {
+       "name": "Birthday cake",
+       "price": 2200,
+       "unit": "2 lb"
+      },
+      {
+       "name": "Fruit cake",
+       "price": 650
+      },
+      {
+       "name": "Chocolate fudge cake",
+       "price": 2600,
+       "unit": "2 lb"
+      },
+      {
+       "name": "Pineapple cake",
+       "price": 2000,
+       "unit": "2 lb"
+      },
+      {
+       "name": "Cream roll",
+       "price": 80
+      }
+     ]
+    },
+    {
+     "section": "Bread",
+     "items": [
+      {
+       "name": "Bread (large)",
+       "price": 190
+      },
+      {
+       "name": "Bread (small)",
+       "price": 110
+      },
+      {
+       "name": "Bun (pack of 6)",
+       "price": 180
+      }
+     ]
+    },
+    {
+     "section": "Biscuits & rusk",
+     "items": [
+      {
+       "name": "Rusk packet",
+       "price": 250
+      },
+      {
+       "name": "Biscuits",
+       "price": 400,
+       "unit": "500g"
+      },
+      {
+       "name": "Cake rusk",
+       "price": 450
+      },
+      {
+       "name": "Zeera biscuits",
+       "price": 450,
+       "unit": "500g"
+      }
+     ]
+    },
+    {
+     "section": "Savoury",
+     "items": [
+      {
+       "name": "Chicken patties",
+       "price": 120
+      },
+      {
+       "name": "Pizza slice",
+       "price": 250
+      },
+      {
+       "name": "Samosa",
+       "price": 60
+      }
+     ]
+    }
+   ],
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": "chaudhry-fruit-stall",
+   "archetype": "fruit",
+   "position": 5,
+   "brand": {
+    "name": "Chaudhry Fruit Stall",
+    "ur": "چوہدری فروٹ سٹال",
+    "color": "#4d7c0f",
+    "trim": "#fde047"
+   },
+   "kind": "Fruit stall",
+   "tagline": "Taaza phal, sahi wazan",
+   "light": {
+    "glow": "#33401a",
+    "k": 0.45,
+    "bulb": "#ffedb8",
+    "point": "#ffedb8",
+    "pool": "#7a9a3d"
+   },
+   "look": {
+    "front": "open",
+    "hero": "mango",
+    "display": "crates",
+    "extra": "scale",
+    "fixture": "bulb"
+   },
+   "menu": [
+    {
+     "section": "Menu",
+     "items": [
+      {
+       "name": "Chaunsa mango",
+       "price": 450,
+       "unit": "kg"
+      },
+      {
+       "name": "Kinnow",
+       "price": 350,
+       "unit": "dozen"
+      },
+      {
+       "name": "Apple (Kala Kulu)",
+       "price": 380,
+       "unit": "kg"
+      },
+      {
+       "name": "Banana",
+       "price": 220,
+       "unit": "dozen"
+      },
+      {
+       "name": "Grapes",
+       "price": 420,
+       "unit": "kg"
+      },
+      {
+       "name": "Papaya",
+       "price": 260,
+       "unit": "kg"
+      }
+     ]
+    }
+   ],
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": "shabbir-chai-dhaba",
+   "archetype": "dhaba",
+   "position": 6,
+   "brand": {
+    "name": "Shabbir Chai Dhaba",
+    "ur": "شبیر چائے ڈھابہ",
+    "color": "#0f766e",
+    "trim": "#e8b93b"
+   },
+   "kind": "Chai & paratha",
+   "tagline": "Chai pehle, paisay baad mein",
+   "light": {
+    "glow": "#5a3414",
+    "k": 0.55,
+    "bulb": "#ffd9a0",
+    "point": "#ffb45e",
+    "pool": "#a8743c"
+   },
+   "look": {
+    "stove": "degh",
+    "seat": "charpai",
+    "shelf": "glasses",
+    "chairs": [
+     "#2456a6",
+     "#c0392b",
+     "#1e6e46",
+     "#e07b24"
+    ]
+   },
+   "menu": [
+    {
+     "section": "Chai",
+     "items": [
+      {
+       "name": "Doodh patti",
+       "price": 80
+      },
+      {
+       "name": "Aadhi chai",
+       "price": 50
+      },
+      {
+       "name": "Elaichi chai",
+       "price": 100
+      },
+      {
+       "name": "Kashmiri chai",
+       "price": 150
+      },
+      {
+       "name": "Green tea",
+       "price": 70
+      },
+      {
+       "name": "Gurr wali chai",
+       "price": 110
+      }
+     ]
+    },
+    {
+     "section": "Nashta",
+     "items": [
+      {
+       "name": "Paratha",
+       "price": 60
+      },
+      {
+       "name": "Aloo paratha",
+       "price": 150
+      },
+      {
+       "name": "Anda paratha",
+       "price": 170
+      },
+      {
+       "name": "Omelette",
+       "price": 120
+      },
+      {
+       "name": "Halwa puri",
+       "price": 250,
+       "note": "2 puri + chana"
+      }
+     ]
+    },
+    {
+     "section": "Snacks",
+     "items": [
+      {
+       "name": "Samosa",
+       "price": 50
+      },
+      {
+       "name": "Pakora (250g)",
+       "price": 200
+      },
+      {
+       "name": "Rusk (2)",
+       "price": 40
+      },
+      {
+       "name": "Biscuit packet",
+       "price": 50
+      }
+     ]
+    },
+    {
+     "section": "Thanda",
+     "items": [
+      {
+       "name": "Lassi",
+       "price": 150
+      },
+      {
+       "name": "Cold drink",
+       "price": 120
+      }
+     ]
+    }
+   ],
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": "bashir-kiryana-store",
+   "archetype": "kiryana",
+   "position": 7,
+   "brand": {
+    "name": "Bashir Kiryana Store",
+    "ur": "بشیر کریانہ سٹور",
+    "color": "#17603a",
+    "trim": "#e8b93b"
+   },
+   "kind": "Grocery",
+   "tagline": "Udhaar in the red register",
+   "light": {
+    "glow": "#4a2a10",
+    "k": 0.5,
+    "bulb": "#ffe2ae",
+    "point": "#ffca7a",
+    "pool": "#9a6a35"
+   },
+   "look": {
+    "rack": "wood",
+    "hero": "badam",
+    "extra": "sacks",
+    "awning": "#b3402e",
+    "fixture": "bulb"
+   },
+   "menu": [
+    {
+     "section": "Atta & chawal",
+     "items": [
+      {
+       "name": "Atta",
+       "price": 165,
+       "unit": "kg"
+      },
+      {
+       "name": "Basmati chawal",
+       "price": 420,
+       "unit": "kg"
+      },
+      {
+       "name": "Sela chawal",
+       "price": 380,
+       "unit": "kg"
+      }
+     ]
+    },
+    {
+     "section": "Daal",
+     "items": [
+      {
+       "name": "Daal masoor",
+       "price": 340,
+       "unit": "kg"
+      },
+      {
+       "name": "Daal chana",
+       "price": 300,
+       "unit": "kg"
+      },
+      {
+       "name": "Daal mash",
+       "price": 560,
+       "unit": "kg"
+      },
+      {
+       "name": "Moong",
+       "price": 380,
+       "unit": "kg"
+      }
+     ]
+    },
+    {
+     "section": "Masala & dry fruit",
+     "items": [
+      {
+       "name": "Haldi",
+       "price": 900,
+       "unit": "kg"
+      },
+      {
+       "name": "Lal mirch",
+       "price": 1100,
+       "unit": "kg"
+      },
+      {
+       "name": "Badam",
+       "price": 2800,
+       "unit": "kg"
+      },
+      {
+       "name": "Kishmish",
+       "price": 1500,
+       "unit": "kg"
+      }
+     ]
+    },
+    {
+     "section": "Daily",
+     "items": [
+      {
+       "name": "Cheeni",
+       "price": 160,
+       "unit": "kg"
+      },
+      {
+       "name": "Chai patti",
+       "price": 950,
+       "unit": "500g"
+      },
+      {
+       "name": "Ghee",
+       "price": 620,
+       "unit": "kg"
+      },
+      {
+       "name": "Namak",
+       "price": 60
+      }
+     ]
+    }
+   ],
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": "lahore-mobile-point",
+   "archetype": "mobile",
+   "position": 8,
+   "brand": {
+    "name": "Lahore Mobile Point",
+    "ur": "لاہور موبائل پوائنٹ",
+    "color": "#7c2d12",
+    "trim": "#fcd34d"
+   },
+   "kind": "Mobile & accessories",
+   "tagline": "Purana phone, sahi daam",
+   "light": {
+    "glow": "#16283a",
+    "k": 0.42,
+    "bulb": "#e6f2ff",
+    "point": "#cfe8ff",
+    "pool": "#4a7fb5"
+   },
+   "look": {
+    "front": "open",
+    "display": "hooks",
+    "hero": "tablet",
+    "extra": "crates",
+    "fixture": "bulb",
+    "demo": "speaker"
+   },
+   "menu": [
+    {
+     "section": "Menu",
+     "items": [
+      {
+       "name": "Used phone",
+       "price": 18500
+      },
+      {
+       "name": "Power bank",
+       "price": 2450
+      },
+      {
+       "name": "Bluetooth speaker",
+       "price": 1850
+      },
+      {
+       "name": "SIM package",
+       "price": 300
+      },
+      {
+       "name": "Memory card 64GB",
+       "price": 1450
+      },
+      {
+       "name": "Phone repair",
+       "price": 800
+      }
+     ]
+    }
+   ],
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": "care-plus-pharmacy",
+   "archetype": "pharmacy",
+   "position": 9,
+   "brand": {
+    "name": "Care Plus Pharmacy",
+    "ur": "کیئر پلس فارمیسی",
+    "color": "#166534",
+    "trim": "#bbf7d0"
+   },
+   "kind": "Pharmacy",
+   "tagline": "Free BP check on Fridays",
+   "light": {
+    "glow": "#173324",
+    "k": 0.4,
+    "bulb": "#e8fff0",
+    "point": "#e8fff0",
+    "pool": "#6fa88a"
+   },
+   "look": {
+    "front": "open",
+    "display": "cabinet",
+    "hero": "bp",
+    "extra": "board",
+    "fixture": "bulb",
+    "layout": "gondola"
+   },
+   "menu": [
+    {
+     "section": "Menu",
+     "items": [
+      {
+       "name": "Paracetamol",
+       "price": 35
+      },
+      {
+       "name": "Cough syrup",
+       "price": 280
+      },
+      {
+       "name": "Sugar check",
+       "price": 150
+      },
+      {
+       "name": "Insulin (on order)",
+       "price": 1850
+      },
+      {
+       "name": "First-aid box",
+       "price": 950
+      },
+      {
+       "name": "Face masks (10)",
+       "price": 180
+      }
+     ]
+    }
+   ],
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": "shahi-sweets",
+   "archetype": "mithai",
+   "position": 10,
+   "brand": {
+    "name": "Shahi Sweets",
+    "ur": "شاہی سویٹس",
+    "color": "#7c2d12",
+    "trim": "#fcd34d"
+   },
+   "kind": "Mithai & sweets",
+   "tagline": "Shaadi ke order bhi liye jate hain",
+   "light": {
+    "glow": "#5a2c14",
+    "k": 0.48,
+    "bulb": "#ffe9c4",
+    "point": "#ffe9c4",
+    "pool": "#d9a441"
+   },
+   "look": {
+    "front": "open",
+    "hero": "jalebi",
+    "display": "case",
+    "extra": "boxes",
+    "fixture": "bulb"
+   },
+   "menu": [
+    {
+     "section": "Menu",
+     "items": [
+      {
+       "name": "Jalebi (garam)",
+       "price": 500,
+       "unit": "kg"
+      },
+      {
+       "name": "Barfi khoya",
+       "price": 820,
+       "unit": "kg"
+      },
+      {
+       "name": "Gulab jamun",
+       "price": 660,
+       "unit": "kg"
+      },
+      {
+       "name": "Patisa",
+       "price": 540,
+       "unit": "kg"
+      },
+      {
+       "name": "Rasgulla",
+       "price": 700,
+       "unit": "kg"
+      },
+      {
+       "name": "Gift box 1kg",
+       "price": 950
+      }
+     ]
+    }
+   ],
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": "grace-fabrics",
+   "archetype": "cloth",
+   "position": 11,
+   "brand": {
+    "name": "Grace Fabrics",
+    "ur": "گریس فیبرکس",
+    "color": "#14532d",
+    "trim": "#fde68a"
+   },
+   "kind": "Cloth & fabrics",
+   "tagline": "Har hafta naya print",
+   "light": {
+    "glow": "#3f2d20",
+    "k": 0.45,
+    "bulb": "#f7ead2",
+    "point": "#f7ead2",
+    "pool": "#9a7b52"
+   },
+   "look": {
+    "front": "open",
+    "hero": "bolts",
+    "display": "suits",
+    "extra": "board",
+    "fixture": "bulb"
+   },
+   "menu": [
+    {
+     "section": "Menu",
+     "items": [
+      {
+       "name": "Printed lawn",
+       "price": 1650
+      },
+      {
+       "name": "Embroidery suit",
+       "price": 3950
+      },
+      {
+       "name": "Khaddar suit",
+       "price": 2150
+      },
+      {
+       "name": "Shawl",
+       "price": 1250
+      },
+      {
+       "name": "Latha",
+       "price": 950,
+       "unit": "m"
+      },
+      {
+       "name": "Trouser fabric",
+       "price": 1100,
+       "unit": "m"
+      }
+     ]
+    }
+   ],
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": "city-bakers",
+   "archetype": "bakery",
+   "position": 12,
+   "brand": {
+    "name": "City Bakers",
+    "ur": "سٹی بیکرز",
+    "color": "#7c2d12",
+    "trim": "#fdba74"
+   },
+   "kind": "Bakery",
+   "tagline": "Garam bread subah 7 baje",
+   "light": {
+    "glow": "#4a2410",
+    "k": 0.48,
+    "bulb": "#ffdfae",
+    "point": "#ffdfae",
+    "pool": "#c47b33"
+   },
+   "look": {
+    "front": "open",
+    "hero": "bread",
+    "display": "case",
+    "extra": "crates",
+    "fixture": "bulb"
+   },
+   "menu": [
+    {
+     "section": "Breads",
+     "items": [
+      {
+       "name": "Sheermal",
+       "price": 120
+      },
+      {
+       "name": "Naan roghni",
+       "price": 90
+      },
+      {
+       "name": "Bakar khani",
+       "price": 60
+      },
+      {
+       "name": "Bread (large)",
+       "price": 190
+      }
+     ]
+    },
+    {
+     "section": "Cakes",
+     "items": [
+      {
+       "name": "Plain cake",
+       "price": 450
+      },
+      {
+       "name": "Cake rusk",
+       "price": 420
+      },
+      {
+       "name": "Pound cake",
+       "price": 600
+      }
+     ]
+    },
+    {
+     "section": "Savoury",
+     "items": [
+      {
+       "name": "Patties (chicken)",
+       "price": 120
+      },
+      {
+       "name": "Chicken bun",
+       "price": 150
+      },
+      {
+       "name": "Vegetable puff",
+       "price": 100
+      }
+     ]
+    }
+   ],
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": "fresh-fruit-point",
+   "archetype": "fruit",
+   "position": 13,
+   "brand": {
+    "name": "Fresh Fruit Point",
+    "ur": "فریش فروٹ پوائنٹ",
+    "color": "#166534",
+    "trim": "#bef264"
+   },
+   "kind": "Fruit stall",
+   "tagline": "Cut phal bhi milta hai",
+   "light": {
+    "glow": "#33401a",
+    "k": 0.45,
+    "bulb": "#ffedb8",
+    "point": "#ffedb8",
+    "pool": "#7a9a3d"
+   },
+   "look": {
+    "front": "glass",
+    "hero": "apple",
+    "display": "shelves",
+    "extra": "board",
+    "fixture": "tubes"
+   },
+   "menu": [
+    {
+     "section": "Menu",
+     "items": [
+      {
+       "name": "Sindhri mango",
+       "price": 400,
+       "unit": "kg"
+      },
+      {
+       "name": "Peach",
+       "price": 340,
+       "unit": "kg"
+      },
+      {
+       "name": "Melon",
+       "price": 180,
+       "unit": "kg"
+      },
+      {
+       "name": "Banana",
+       "price": 240,
+       "unit": "dozen"
+      },
+      {
+       "name": "Plum",
+       "price": 300,
+       "unit": "kg"
+      },
+      {
+       "name": "Fruit chaat box",
+       "price": 250
+      }
+     ]
+    }
+   ],
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": "butt-karahi-tikka",
+   "archetype": "dhaba",
+   "position": 14,
+   "brand": {
+    "name": "Butt Karahi & Tikka",
+    "ur": "بٹ کڑاہی",
+    "color": "#9b1c1c",
+    "trim": "#f4d35e"
+   },
+   "kind": "Karahi & BBQ",
+   "tagline": "Karahi in 20 minutes",
+   "light": {
+    "glow": "#3a1408",
+    "k": 0.5,
+    "bulb": "#ffe6c8",
+    "point": "#ff8a4c",
+    "pool": "#9a4a25"
+   },
+   "look": {
+    "stove": "karahi",
+    "seat": "bench",
+    "shelf": "matka",
+    "chairs": [
+     "#9b1c1c",
+     "#2b2b2b",
+     "#9b1c1c",
+     "#2b2b2b"
+    ]
+   },
+   "menu": [
+    {
+     "section": "Karahi",
+     "items": [
+      {
+       "name": "Chicken karahi (half)",
+       "price": 1400
+      },
+      {
+       "name": "Chicken karahi (full)",
+       "price": 2600
+      },
+      {
+       "name": "Mutton karahi (half)",
+       "price": 2600,
+       "note": "45 min"
+      },
+      {
+       "name": "Mutton karahi (full)",
+       "price": 4900,
+       "note": "45 min"
+      },
+      {
+       "name": "White karahi (half)",
+       "price": 1600
+      }
+     ]
+    },
+    {
+     "section": "BBQ",
+     "items": [
+      {
+       "name": "Chicken tikka (leg)",
+       "price": 450
+      },
+      {
+       "name": "Chicken tikka (chest)",
+       "price": 480
+      },
+      {
+       "name": "Seekh kabab (4)",
+       "price": 600
+      },
+      {
+       "name": "Malai boti",
+       "price": 900
+      },
+      {
+       "name": "Reshmi kabab",
+       "price": 850
+      }
+     ]
+    },
+    {
+     "section": "Roti",
+     "items": [
+      {
+       "name": "Tandoori roti",
+       "price": 30
+      },
+      {
+       "name": "Roghni naan",
+       "price": 70
+      },
+      {
+       "name": "Kulcha",
+       "price": 60
+      },
+      {
+       "name": "Garlic naan",
+       "price": 90
+      }
+     ]
+    },
+    {
+     "section": "Drinks & sides",
+     "items": [
+      {
+       "name": "Lassi (meethi)",
+       "price": 180
+      },
+      {
+       "name": "Lassi (namkeen)",
+       "price": 170
+      },
+      {
+       "name": "Raita",
+       "price": 80
+      },
+      {
+       "name": "Salad",
+       "price": 80
+      },
+      {
+       "name": "Cold drink",
+       "price": 120
+      }
+     ]
+    }
+   ],
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": "al-madina-general-store",
+   "archetype": "kiryana",
+   "position": 15,
+   "brand": {
+    "name": "Al-Madina General Store",
+    "ur": "المدینہ جنرل سٹور",
+    "color": "#1d4e89",
+    "trim": "#9fd3ff"
+   },
+   "kind": "General store",
+   "tagline": "Thanda paani free",
+   "light": {
+    "glow": "#1c2a36",
+    "k": 0.42,
+    "bulb": "#eef8ff",
+    "point": "#dff0ff",
+    "pool": "#6f8fa8"
+   },
+   "look": {
+    "rack": "metal",
+    "hero": "shehad",
+    "extra": "fridge",
+    "awning": "#1d4e89",
+    "fixture": "tubes"
+   },
+   "menu": [
+    {
+     "section": "Drinks",
+     "items": [
+      {
+       "name": "Cold drink",
+       "price": 220,
+       "unit": "1.5L"
+      },
+      {
+       "name": "Juice",
+       "price": 320,
+       "unit": "1L"
+      },
+      {
+       "name": "Mineral water",
+       "price": 90,
+       "unit": "1.5L"
+      }
+     ]
+    },
+    {
+     "section": "Dairy & bakery",
+     "items": [
+      {
+       "name": "Anday (dozen)",
+       "price": 420
+      },
+      {
+       "name": "Bread",
+       "price": 180
+      },
+      {
+       "name": "Milk pack",
+       "price": 280,
+       "unit": "1L"
+      },
+      {
+       "name": "Biscuits",
+       "price": 100
+      }
+     ]
+    },
+    {
+     "section": "Home",
+     "items": [
+      {
+       "name": "Pillow (basic)",
+       "price": 600
+      },
+      {
+       "name": "Cooking oil",
+       "price": 620,
+       "unit": "L"
+      },
+      {
+       "name": "Shehad",
+       "price": 1600
+      },
+      {
+       "name": "Soap",
+       "price": 150
+      },
+      {
+       "name": "Washing powder",
+       "price": 350,
+       "unit": "1kg"
+      }
+     ]
+    }
+   ],
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": "rahat-bedding-centre",
+   "archetype": "cloth",
+   "position": 16,
+   "brand": {
+    "name": "Rahat Bedding Centre",
+    "ur": "راحت بیڈنگ سینٹر",
+    "color": "#1e40af",
+    "trim": "#fbbf24"
+   },
+   "kind": "Bedding & pillows",
+   "tagline": "Har size ka takiya",
+   "light": {
+    "glow": "#3f2d20",
+    "k": 0.45,
+    "bulb": "#f7ead2",
+    "point": "#f7ead2",
+    "pool": "#9a7b52"
+   },
+   "look": {
+    "front": "glass",
+    "hero": "suit",
+    "display": "bolts",
+    "extra": "rolls",
+    "fixture": "tubes"
+   },
+   "menu": [
+    {
+     "section": "Menu",
+     "items": [
+      {
+       "name": "Pillow (fibre)",
+       "price": 950
+      },
+      {
+       "name": "Pillow (foam)",
+       "price": 1400
+      },
+      {
+       "name": "Bedsheet double",
+       "price": 2600
+      },
+      {
+       "name": "Pillow cover (pair)",
+       "price": 450
+      },
+      {
+       "name": "Razai",
+       "price": 5500
+      },
+      {
+       "name": "Cushion",
+       "price": 650
+      }
+     ]
+    }
+   ],
+   "last_checked": "2026-12-08",
+   "sign_sub": "Pillows  ·  Bedsheets  ·  Razai  ·  Cushions"
+  },
+  {
+   "id": "haji-nihari-house",
+   "archetype": "dhaba",
+   "position": 17,
+   "brand": {
+    "name": "Haji Nihari House",
+    "ur": "حاجی نہاری",
+    "color": "#6b3a1e",
+    "trim": "#f0c36a"
+   },
+   "kind": "Nihari & paye",
+   "tagline": "Nihari from 6am",
+   "light": {
+    "glow": "#4a2a10",
+    "k": 0.5,
+    "bulb": "#ffe2ae",
+    "point": "#ffca7a",
+    "pool": "#9a6a35"
+   },
+   "look": {
+    "stove": "karahi",
+    "seat": "charpai",
+    "shelf": "glasses",
+    "chairs": [
+     "#e07b24",
+     "#2456a6",
+     "#e07b24",
+     "#1e6e46"
+    ]
+   },
+   "menu": [
+    {
+     "section": "Nihari",
+     "items": [
+      {
+       "name": "Nihari plate",
+       "price": 650
+      },
+      {
+       "name": "Nalli nihari",
+       "price": 850
+      },
+      {
+       "name": "Maghaz nihari",
+       "price": 950
+      },
+      {
+       "name": "Nihari (half kg pack)",
+       "price": 1600
+      }
+     ]
+    },
+    {
+     "section": "Paye & siri",
+     "items": [
+      {
+       "name": "Paye plate",
+       "price": 600
+      },
+      {
+       "name": "Siri paye",
+       "price": 800
+      }
+     ]
+    },
+    {
+     "section": "Roti",
+     "items": [
+      {
+       "name": "Khamiri roti",
+       "price": 40
+      },
+      {
+       "name": "Kulcha",
+       "price": 60
+      },
+      {
+       "name": "Roghni naan",
+       "price": 70
+      }
+     ]
+    },
+    {
+     "section": "Drinks",
+     "items": [
+      {
+       "name": "Lassi",
+       "price": 170
+      },
+      {
+       "name": "Doodh patti",
+       "price": 80
+      },
+      {
+       "name": "Cold drink",
+       "price": 120
+      }
+     ]
+    }
+   ],
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": "chaudhry-store",
+   "archetype": "kiryana",
+   "position": 18,
+   "brand": {
+    "name": "Chaudhry Store",
+    "ur": "چوہدری سٹور",
+    "color": "#2e7d32",
+    "trim": "#f4d35e"
+   },
+   "kind": "Grocery",
+   "tagline": "Wholesale rates",
+   "light": {
+    "glow": "#4a2a10",
+    "k": 0.5,
+    "bulb": "#ffe2ae",
+    "point": "#ffca7a",
+    "pool": "#9a6a35"
+   },
+   "look": {
+    "rack": "wood",
+    "hero": "shehad",
+    "extra": "sacks",
+    "awning": "#2e7d32",
+    "fixture": "tubes"
+   },
+   "menu": [
+    {
+     "section": "Atta & chawal",
+     "items": [
+      {
+       "name": "Atta",
+       "price": 165,
+       "unit": "kg"
+      },
+      {
+       "name": "Basmati chawal",
+       "price": 420,
+       "unit": "kg"
+      }
+     ]
+    },
+    {
+     "section": "Daal",
+     "items": [
+      {
+       "name": "Daal masoor",
+       "price": 340,
+       "unit": "kg"
+      },
+      {
+       "name": "Daal chana",
+       "price": 300,
+       "unit": "kg"
+      }
+     ]
+    },
+    {
+     "section": "Daily",
+     "items": [
+      {
+       "name": "Shehad",
+       "price": 1500
+      },
+      {
+       "name": "Chai patti",
+       "price": 950,
+       "unit": "500g"
+      },
+      {
+       "name": "Cheeni",
+       "price": 160,
+       "unit": "kg"
+      },
+      {
+       "name": "Cooking oil",
+       "price": 620,
+       "unit": "L"
+      },
+      {
+       "name": "Anday (dozen)",
+       "price": 420
+      }
+     ]
+    }
+   ],
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": "sleepwell-takiya-house",
+   "archetype": "cloth",
+   "position": 19,
+   "brand": {
+    "name": "Sleepwell Takiya House",
+    "ur": "سلیپ ویل تکیہ ہاؤس",
+    "color": "#6d28d9",
+    "trim": "#fde68a"
+   },
+   "kind": "Pillows & cushions",
+   "tagline": "Takiya bhi, gao takiya bhi",
+   "light": {
+    "glow": "#3f2d20",
+    "k": 0.45,
+    "bulb": "#f7ead2",
+    "point": "#f7ead2",
+    "pool": "#9a7b52"
+   },
+   "look": {
+    "front": "open",
+    "hero": "bolts",
+    "display": "suits",
+    "extra": "board",
+    "fixture": "bulb"
+   },
+   "menu": [
+    {
+     "section": "Menu",
+     "items": [
+      {
+       "name": "Pillow (soft)",
+       "price": 850
+      },
+      {
+       "name": "Pillow (memory foam)",
+       "price": 2900
+      },
+      {
+       "name": "Baby pillow",
+       "price": 550
+      },
+      {
+       "name": "Floor cushion",
+       "price": 1200
+      },
+      {
+       "name": "Gao takiya",
+       "price": 1800
+      },
+      {
+       "name": "Pillow cover",
+       "price": 250
+      }
+     ]
+    }
+   ],
+   "last_checked": "2026-12-08",
+   "sign_sub": "Takiya  ·  Gao takiya  ·  Cushions  ·  Covers"
+  },
+  {
+   "id": "abba-ji-chai-dhaba",
+   "archetype": "dhaba",
+   "position": 20,
+   "brand": {
+    "name": "Abba Ji Chai Dhaba",
+    "ur": "ابا جی چائے",
+    "color": "#14532d",
+    "trim": "#e8b93b"
+   },
+   "kind": "Chai & paratha",
+   "tagline": "Since 1998",
+   "light": {
+    "glow": "#5a3414",
+    "k": 0.55,
+    "bulb": "#ffd9a0",
+    "point": "#ffb45e",
+    "pool": "#a8743c"
+   },
+   "look": {
+    "stove": "degh",
+    "seat": "bench",
+    "shelf": "matka",
+    "chairs": [
+     "#c0392b",
+     "#1e6e46",
+     "#2456a6",
+     "#c0392b"
+    ]
+   },
+   "menu": [
+    {
+     "section": "Chai",
+     "items": [
+      {
+       "name": "Doodh patti",
+       "price": 80
+      },
+      {
+       "name": "Aadhi chai",
+       "price": 50
+      },
+      {
+       "name": "Elaichi chai",
+       "price": 100
+      },
+      {
+       "name": "Kashmiri chai",
+       "price": 150
+      },
+      {
+       "name": "Green tea",
+       "price": 70
+      },
+      {
+       "name": "Gurr wali chai",
+       "price": 110
+      }
+     ]
+    },
+    {
+     "section": "Nashta",
+     "items": [
+      {
+       "name": "Paratha",
+       "price": 60
+      },
+      {
+       "name": "Aloo paratha",
+       "price": 150
+      },
+      {
+       "name": "Anda paratha",
+       "price": 170
+      },
+      {
+       "name": "Omelette",
+       "price": 120
+      },
+      {
+       "name": "Halwa puri",
+       "price": 250,
+       "note": "2 puri + chana"
+      }
+     ]
+    },
+    {
+     "section": "Snacks",
+     "items": [
+      {
+       "name": "Samosa",
+       "price": 50
+      },
+      {
+       "name": "Pakora (250g)",
+       "price": 200
+      },
+      {
+       "name": "Rusk (2)",
+       "price": 40
+      },
+      {
+       "name": "Biscuit packet",
+       "price": 50
+      }
+     ]
+    }
+   ],
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": "faisal-mart",
+   "archetype": "kiryana",
+   "position": 21,
+   "brand": {
+    "name": "Faisal Mart",
+    "ur": "فیصل مارٹ",
+    "color": "#1f3a93",
+    "trim": "#9fd3ff"
+   },
+   "kind": "Mini mart",
+   "tagline": "Card accepted",
+   "light": {
+    "glow": "#1c2a36",
+    "k": 0.42,
+    "bulb": "#eef8ff",
+    "point": "#dff0ff",
+    "pool": "#6f8fa8"
+   },
+   "look": {
+    "rack": "metal",
+    "hero": "badam",
+    "extra": "fridge",
+    "awning": "#1f3a93",
+    "fixture": "bulb"
+   },
+   "menu": [
+    {
+     "section": "Snacks",
+     "items": [
+      {
+       "name": "Chips",
+       "price": 100
+      },
+      {
+       "name": "Dry fruit pack",
+       "price": 1200
+      },
+      {
+       "name": "Chocolate",
+       "price": 150
+      },
+      {
+       "name": "Nimko",
+       "price": 250,
+       "unit": "250g"
+      }
+     ]
+    },
+    {
+     "section": "Drinks & dairy",
+     "items": [
+      {
+       "name": "Juice",
+       "price": 320,
+       "unit": "1L"
+      },
+      {
+       "name": "Yogurt",
+       "price": 260
+      },
+      {
+       "name": "Milk pack",
+       "price": 280,
+       "unit": "1L"
+      }
+     ]
+    },
+    {
+     "section": "Home",
+     "items": [
+      {
+       "name": "Bread",
+       "price": 180
+      },
+      {
+       "name": "Soap",
+       "price": 150
+      },
+      {
+       "name": "Shampoo",
+       "price": 450
+      },
+      {
+       "name": "Tissue box",
+       "price": 220
+      }
+     ]
+    }
+   ],
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": "madni-shalwar-suits",
+   "archetype": "cloth",
+   "position": 22,
+   "brand": {
+    "name": "Madni Shalwar Suits",
+    "ur": "مدنی شلوار سوٹ",
+    "color": "#9a3412",
+    "trim": "#fbbf24"
+   },
+   "kind": "Cloth & fabrics",
+   "tagline": "Ready-made, sab size",
+   "light": {
+    "glow": "#3f2d20",
+    "k": 0.45,
+    "bulb": "#f7ead2",
+    "point": "#f7ead2",
+    "pool": "#9a7b52"
+   },
+   "look": {
+    "front": "glass",
+    "hero": "suit",
+    "display": "bolts",
+    "extra": "rolls",
+    "fixture": "tubes"
+   },
+   "menu": [
+    {
+     "section": "Menu",
+     "items": [
+      {
+       "name": "Shalwar kameez (ready)",
+       "price": 2800
+      },
+      {
+       "name": "Kurta",
+       "price": 1600
+      },
+      {
+       "name": "Shalwar only",
+       "price": 700
+      },
+      {
+       "name": "Waistcoat",
+       "price": 2400
+      },
+      {
+       "name": "Kids shalwar suit",
+       "price": 1450
+      }
+     ]
+    }
+   ],
+   "last_checked": "2026-12-08",
+   "sign_sub": "Shalwar kameez  ·  Kurta  ·  Waistcoat  ·  Kids"
+  },
+  {
+   "id": "home-linen-point",
+   "archetype": "cloth",
+   "position": 23,
+   "brand": {
+    "name": "Home Linen Point",
+    "ur": "ہوم لینن پوائنٹ",
+    "color": "#0f766e",
+    "trim": "#fde68a"
+   },
+   "kind": "Home textiles",
+   "tagline": "Ghar ka kapra",
+   "light": {
+    "glow": "#3f2d20",
+    "k": 0.45,
+    "bulb": "#f7ead2",
+    "point": "#f7ead2",
+    "pool": "#9a7b52"
+   },
+   "look": {
+    "front": "open",
+    "hero": "bolts",
+    "display": "suits",
+    "extra": "board",
+    "fixture": "bulb"
+   },
+   "menu": [
+    {
+     "section": "Menu",
+     "items": [
+      {
+       "name": "Towel set",
+       "price": 1350
+      },
+      {
+       "name": "Curtain (pair)",
+       "price": 3200
+      },
+      {
+       "name": "Table cover",
+       "price": 900
+      },
+      {
+       "name": "Pillow cover (pair)",
+       "price": 400
+      },
+      {
+       "name": "Mattress cover",
+       "price": 1700
+      }
+     ]
+    }
+   ],
+   "last_checked": "2026-12-08",
+   "sign_sub": "Towels  ·  Curtains  ·  Covers  ·  Linen"
+  }
+ ]
+}
